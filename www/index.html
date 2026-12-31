@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Hece Bahçesi - Bölüm Geçmeli</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="season-0">
+
+<div class="bg-decor d1" id="dec1">🌸</div>
+<div class="bg-decor d2" id="dec2">🌿</div>
+<div class="bg-decor d3" id="dec3">🌷</div>
+<div class="bg-decor d4" id="dec4">🍀</div>
+
+<div class="app">
+  <div class="header-board">
+    <div class="header-top">
+      <div class="pill" id="seasonBadge">🌸 İlkbahar</div>
+      <div class="title-center">
+        <h1>Hece Bahçesi</h1>
+        <div class="level-label" id="levelLabel">1. Bölüm · Kolay</div>
+      </div>
+      <div class="pill" id="scoreBadge">⭐ 0</div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="progress-text">
+      <span id="goalText">Bölüm Hedefi: 0 / 4 Kelime</span>
+      <span id="modeBadge">3×4 Tahta</span>
+    </div>
+  </div>
+
+  <div class="word-bar placeholder" id="wordBar">Hecelere dokun, kelimeni kur</div>
+
+  <div class="board-frame">
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <div class="controls">
+    <button class="ctrl-btn" id="shuffleBtn">
+      <span class="icon">🔄</span>
+      <span>Karıştır</span>
+      <span class="ctrl-sub">Yer değiştir</span>
+    </button>
+    <button class="ctrl-btn" id="hintBtn">
+      <span class="icon">🏮</span>
+      <span>İpucu</span>
+      <span class="ctrl-sub" id="hintSub">Sınırsız</span>
+    </button>
+    <button class="ctrl-btn" id="albumBtn">
+      <span class="icon">📖</span>
+      <span>Defter (<span id="albumCount">0</span>)</span>
+      <span class="ctrl-sub">Toplananlar</span>
+    </button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- Bölüm Bitti Modalı -->
+<div class="modal" id="levelModal">
+  <div class="modal-card">
+    <h2 id="levelModalTitle">🎉 1. Bölüm Bitti!</h2>
+    <div class="stars-row" id="levelStars">⭐⭐⭐</div>
+    <div class="level-summary" id="levelSummary">Harika iş çıkardın! Tüm kelimeleri buldun.</div>
+    <div class="next-note" id="nextLevelNote">2. Bölümde biraz daha fazla hece ve yeni kelimeler seni bekliyor!</div>
+    <button class="primary-btn" id="nextLevelBtn">2. BÖLÜME GEÇ ▶</button>
+  </div>
+</div>
+
+<!-- Bahçe Defteri Modalı -->
+<div class="modal" id="albumModal">
+  <div class="modal-card">
+    <h2>Bahçe Defteri 🌸</h2>
+    <div class="album-list" id="albumList"></div>
+    <button class="primary-btn" id="closeAlbum">OYUNA DÖN</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
