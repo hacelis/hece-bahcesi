@@ -28,6 +28,8 @@ jobs:
 
           # Web dosyalarını kopyala
           cp -r www/* app/src/main/assets/www/
+mkdir -p app/src/main/res/mipmap-xxxhdpi
+cp icon.png app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
 
           # settings.gradle
           cat << 'EOF' > settings.gradle
@@ -116,6 +118,8 @@ jobs:
                   </activity>
               </application>
           </manifest>
+          android:icon="@mipmap/ic_launcher"
+
           EOF
 
           # MainActivity.java (WebView - İnternetsiz & Tam Ekran)
